@@ -1,40 +1,42 @@
 <h1 align="center">Hii there! 👋 I'm Muktesh Gawale</h1>
 
 <p align="center">
-  <b> Data Scientist | Machine Learning | AI | NLP | LLM | Cloud & Predictive Analytics</b>
+  <b>Business Intelligence | Data Engineering | LLMs & AI Agents | BigQuery · Airflow · Looker · Claude</b>
 </p>
 
 ---
 
-### 📌 About Me  
-- 🎓 MSc **Data Science** graduate from **University of Nottingham, UK**  
-- 💡 Passionate about **Data Science, Machine Learning, AI, LLM, Big Data, and Predictive Analytics**  
-- 🛠 Skilled in **Python, SQL, ML, AI, Airflow, Looker, and Cloud Platforms**  
-- 🌍 Always open to collaborating on **data-driven innovations** and **scalable & impactfull solutions**  
-- 📫 Reach me at: **[mukteshgawale@gmail.com](mailto:mukteshgawale@gmail.com)**  
-
----
-### 🎯 Career Goals  
-🚀 As an MSc Data Science graduate from the University of Nottingham, I am eager to apply my knowledge in Data Science, Machine Learning, AI and Predictive Analytics to real world challenges. My goal is to work on data driven solutions that optimise decision making, enhance efficiency, and contribute to innovation in industries leveraging AI, Cloud Computing, and Statistical Analysis.
+### 📌 About Me
+- 💼 Currently working as a **Business Intelligence Intern at Carousell Group**.
+- 🎓 MSc **Data Science** graduate from the **University of Nottingham, UK**.
+- 💡 Passionate about **Business Intelligence, Data Engineering, Data Science, Machine Learning, Generative AI, and LLMs**.
+- 🛠️ Skilled in **Python, SQL, ML, AI, BigQuery, Airflow and Looker**.
+- 🚀 Experienced in building **scalable data pipelines, AI-powered solutions, data observability systems, and analytics platforms**.
+- 🌍 Open to collaborating on **data-driven innovations and scalable, impactful solutions**.
+- 📫 Reach me at: [mukteshgawale@gmail.com](mailto:mukteshgawale@gmail.com)
 
 ---
 ### 🔍 Projects I've Worked On  
-- 🤖 **Advanced Machine Learning & AI Techniques**: Applied **cutting-edge ML and AI algorithms** for predictive modeling, achieving high accuracy on complex, real world datasets.
-- 🧠 **Natural Language Processing (NLP)**: Built NLP pipelines for **text classification, sentiment analysis**, and **entity recognition**, enhancing the ability to extract insights from unstructured text data.
-- 🛢️ **Data Analysis using SQL**: Extracted actionable insights from **large-scale relational datasets** to support business and technical decision making.
-- 📊 **Data Analysis & Visualization**: Translated raw data into **clear, compelling visual narratives** using **Python, R**, and BI platforms such as **Looker and Power BI**.
-- 📈 **R, Statistics & AI Projects**: Developed and deployed **statistical and AI models** leveraging **hypothesis testing, regression, probabilistic reasoning**, and **machine learning** to solve real world problems.
-
+- 🤖 **LLM-Powered Analytics & AI Agents:** Contributed to AI-powered analytics platforms using LLMs, MCP tools, natural-language-to-SQL generation, and interactive data visualizations.
+- 🛡️ **Data Quality & Observability:** Designed automated data quality pipelines and dashboards to monitor data freshness, completeness, schema drift, anomalies, and overall data health.
+- ⚙️ **Data Engineering & ETL:** Developed and maintained production data pipelines, cross database integrations, and automated workflows using Python, Apache Airflow, BigQuery, PostgreSQL, and GCP.
+- 📊 **Business Intelligence & Data Modelling:** Developed LookML models, dashboards, reusable SQL query templates, and reporting solutions across multiple markets.
+- 🔄 **AI-Powered Automation & Optimization:** Leveraged Generative AI to automate SQL migration, identify unused BI components, and improve data engineering workflows.
+- 🧠 **Natural Language Processing (NLP)**: Built NLP pipelines for text classification, sentiment analysis, and entity recognition, enhancing the ability to extract insights from unstructured text data.
+- 📈 **Machine Learning & Statistics:** Applied predictive modelling, regression, classification, clustering, hypothesis testing, and statistical analysis to real-world datasets.
 
 ---
 
-### 🛠 Tech Stack  
-🔹 **Languages**: Python, SQL  
-🔹 **Machine Learning**: Regression, Classification, Clustering  
-🔹 **Data Visualization**: Looker, Power BI, Matplotlib, Seaborn, Pandas, NumPy  
-🔹 **Databases**: MySQL  
-🔹 **Cloud Platforms**: AWS, GCP  
-🔹 **Statistical Analysis**: Regression Analysis, Hypothesis Testing, GLM's 
+### 🛠️ Tech Stack
+🔹 **Languages:** Python, SQL
+🔹 **Data Engineering:** Apache Airflow, ETL, Data Modelling, Data Observability  
+🔹 **Databases & Warehousing:** BigQuery, PostgreSQL  
+🔹 **AI & Machine Learning:** LLMs, AI Agents, MCP, NLP, Regression, Classification, Clustering  
+🔹 **BI & Visualization:** Looker, LookML, Matplotlib, Seaborn  
+🔹 **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA) 
+🔹 **Cloud Platforms:** GCP, AWS  
+🔹 **Development Tools:** Docker, Git/GitHub
+🔹 **Statistical Analysis**: Regression Analysis, Hypothesis Testing, Statistical Modelling, GLMs
 
 ---
 
