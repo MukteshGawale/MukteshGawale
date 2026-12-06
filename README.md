@@ -1,7 +1,7 @@
 <h1 align="center">Hii there! 👋 I'm Muktesh Gawale</h1>
 
 <p align="center">
-  <b>Business Intelligence | Data Engineering | LLMs & AI Agents | BigQuery · Airflow · Looker · Claude</b>
+  <b>Business Intelligence | Data Engineering | LLMs & AI Agents | BigQuery · Airflow · Looker </b>
 </p>
 
 ---
@@ -31,7 +31,7 @@
 - **Languages:** Python, SQL
 - **Data Engineering:** Apache Airflow, ETL, Data Modelling, Data Observability
 - **Databases & Warehousing:** BigQuery, PostgreSQL
-- **AI & Machine Learning:** LLMs, AI Agents, MCP, NLP, Regression, Classification, Clustering
+- **AI & Machine Learning:** AI Agents, MCP, NLP, LSTM, CNN, Regression, Classification, Clustering
 - **BI & Visualization:** Looker, LookML, Matplotlib, Seaborn
 - **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA)
 - **Cloud Platforms:** GCP, AWS
