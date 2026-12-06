@@ -28,15 +28,15 @@
 ---
 
 ### 🛠️ Tech Stack
-🔹 **Languages:** Python, SQL
-🔹 **Data Engineering:** Apache Airflow, ETL, Data Modelling, Data Observability  
-🔹 **Databases & Warehousing:** BigQuery, PostgreSQL  
-🔹 **AI & Machine Learning:** LLMs, AI Agents, MCP, NLP, Regression, Classification, Clustering  
-🔹 **BI & Visualization:** Looker, LookML, Matplotlib, Seaborn  
-🔹 **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA) 
-🔹 **Cloud Platforms:** GCP, AWS  
-🔹 **Development Tools:** Docker, Git/GitHub
-🔹 **Statistical Analysis**: Regression Analysis, Hypothesis Testing, Statistical Modelling, GLMs
+- **Languages:** Python, SQL
+- **Data Engineering:** Apache Airflow, ETL, Data Modelling, Data Observability
+- **Databases & Warehousing:** BigQuery, PostgreSQL
+- **AI & Machine Learning:** LLMs, AI Agents, MCP, NLP, Regression, Classification, Clustering
+- **BI & Visualization:** Looker, LookML, Matplotlib, Seaborn
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA)
+- **Cloud Platforms:** GCP, AWS
+- **Development Tools:** Docker, Git/GitHub, Claude
+- **Statistical Analysis:** Regression Analysis, Hypothesis Testing, Statistical Modelling, GLMs
 
 ---
 
